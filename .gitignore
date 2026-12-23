@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment variables (NEVER commit secrets)
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+
+# Local JSON database (contains user records)
+server/data/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
